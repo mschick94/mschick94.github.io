@@ -12,10 +12,10 @@ tags: ["Value-at-Risk", "Expected Shortfall", "Volatility Models", "Tail Risk", 
 
 <!--more-->
 
-Basel regulations require banks to forecast 10-day-ahead Value-at-Risk (VaR) and Expected Shortfall (ES) for their trading portfolios.
+We investigate the joint impact of portfolio aggregation, inclusion of high-frequency data and skewness on the quality of 10-day ahead Expected Shortfall (ES) and Value-at-Risk (VaR) of a portfolio of 50 stocks. The ES and VaR forecasts are constructed using daily returns and realized (co)variance from 2003 until 2023, turned into a single portfolio. We model the multivariate distribution directly or use a copula specification. In addition, we allow for different distributions of innovations, including parametric distributions that explicitly account for skewness. Using proper scoring rules and backtests, we find that ES and VaR forecasts based on a $t$-copula with constant correlations can statistically not be beaten by any competitor. This implies that including high-frequency, as well using (parametric) skewed distributions does statistically not produce better risk forecasts. Our results are robust to portfolio size, estimation window and portfolio weights.
 
-We compare a wide range of volatility models, including multivariate and copula-based approaches, evaluating predictive accuracy via the joint loss function of Fissler and Ziegel (2016) as well as formal backtesting procedures.
+**[Download Draft (PDF) →](/papers/VaR_ES_PF.pdf)**
 
-Simple copula-based models estimated at the asset level perform best, outperforming both more complex multivariate volatility models and univariate benchmarks applied directly to portfolio returns.
+---
 
 **[Code on GitHub →](https://github.com/mschick94/cumulative-value-at-risk-expected-shortfall)**
