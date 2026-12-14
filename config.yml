@@ -55,11 +55,13 @@ params:
     profileMode:
           enabled: true
           title: "Manuel Schick"
-          subtitle: "I am a Postdoctoral Researcher at the Chair of Econometrics at Heidelberg University. I received my PhD in Economics from Heidelberg University in 2026. My research interests comprise macroeconomic forecasting, density and tail risk modeling, survey expectations, econometrics, and empirical finance. Before my PhD, I earned a Master's degree in Economics and Finance from the University of Tübingen, where I also worked as a student assistant at the Institute for Applied Economic Research (IAW)."
+          subtitle: "I am a Postdoctoral Researcher at the Chair of Econometrics at Heidelberg University. I received my PhD in Economics from Heidelberg University in 2026. My research interests comprise macroeconomic forecasting, density and tail risk modeling, survey expectations, econometrics, and empirical finance. Before my PhD, I earned a Master's degree in Economics and Finance from the University of Tübingen, where I also worked as a student assistant at the Institute for Applied Economic Research (IAW).\n\n**I am on the 2026/27 economics job market.** My job market paper is *Nowcasting Growth-at-Risk using the Survey of Professional Forecasters*."
           imageUrl: "picture_new.jpg"
           imageWidth: 160
           imageHeight: 160
           buttons:
+            - name: Job Market Paper
+              url: papers/SPF_GaR.pdf
             - name: Research
               url: research/
             - name: Talks
